@@ -8,4 +8,4 @@ RUN pip install --no-chache-dir -r requirments.txt
 
 COPY . .
 
-CMD["python","main.py"]
+CMD ["python","main.py"]
