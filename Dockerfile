@@ -6,6 +6,6 @@ COPY requirments.txt
 
 RUN pip install --no-chache-dir -r requirments.txt
 
-COPY ..
+COPY . .
 
 CMD["python","main.py"]
