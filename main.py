@@ -2,6 +2,9 @@
 
 import discord
 
+with open("token.txt") as t:
+    token = t.read().strip()
+
 class MyClient(discord.Client):
     async def on_ready(self):
         print(f'Logged on as {self.user}!')
