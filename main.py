@@ -17,6 +17,6 @@ async def on_message(message):
     if message.author == client.user:
         return
     if message.content.startswith('$Привет'):
-        await message.channel.send('Привет!')
+        await message.channel.send(f'Привет {message.author.global_name}!')
 
 client.run(bot_token)
