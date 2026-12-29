@@ -3,16 +3,20 @@ import os
 import discord
 
 bot_token = os.getenv("BOT_TOKEN")
-
-class MyClient(discord.Client):
-    async def on_ready(self):
-        print(f'Logged on as {self.user}!',flush=True)
-
-    async def on_message(self, message):
-        print(f'Message from {message.author}: {message.content}',flush=True)
-
 intents = discord.Intents.default()
 intents.message_content = True
 
-client = MyClient(intents=intents)
+client = discord.Client(intents=intents)
+
+@client.event
+async def on_ready():
+    print(f'Logged in as {client.user}',flush=True)
+
+@client.event
+async def on_message(message):
+    if message.author == client.user:
+        return
+    if message.content.startswith('$Привет'):
+        await message.channel.send('Привет!')
+
 client.run(bot_token)
