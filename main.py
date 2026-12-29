@@ -2,7 +2,7 @@
 import os
 import discord
 
-bot_token = os.getenv("DISCORD_BOT_TOKEN")
+bot_token = os.getenv("BOT_TOKEN")
 
 class MyClient(discord.Client):
     async def on_ready(self):
