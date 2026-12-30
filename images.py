@@ -1,0 +1,5 @@
+from random import choice
+umas = ["https://i.pinimg.com/736x/7c/98/bb/7c98bbe8e5e17bda3053beaba76100e4.jpg","https://i.pinimg.com/736x/9e/c9/d2/9ec9d2ca0d6887a301ab7bf3de1fbf37.jpg","https://i.pinimg.com/736x/94/09/9f/94099fedef9d79c5261fb79fa25815af.jpg","https://i.pinimg.com/736x/0f/20/d0/0f20d0788956dd5b50dacd51ac0cca5f.jpg","https://i.pinimg.com/736x/6c/1f/9d/6c1f9d6fe42fdc50ea472127799fe2fe.jpg","https://i.pinimg.com/736x/42/10/49/42104990d03ddfcbcf5b56638aed3aa4.jpg","https://i.pinimg.com/736x/1e/9e/e1/1e9ee17e4a77fc4bcc94b062bca42dd4.jpg","https://i.pinimg.com/736x/69/d0/43/69d043411000fdf00302f892925e7c5c.jpg","https://i.pinimg.com/736x/16/3e/6a/163e6a4ee089653524c7e9399a330433.jpg","https://i.pinimg.com/736x/09/61/d6/0961d660dfd0585d141ceca5ed716a66.jpg","https://i.pinimg.com/736x/10/59/f1/1059f1431b0262fe86313299efd8d5b3.jpg","https://i.pinimg.com/736x/2e/37/38/2e3738b175a3f1f950c3fd98facff913.jpg","https://i.pinimg.com/1200x/df/0d/6c/df0d6c0b678e1fa1d54a67be7e168e8b.jpg"]
+def randuma():
+    global umas
+    return choice(umas)
